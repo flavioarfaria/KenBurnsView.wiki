@@ -20,7 +20,7 @@
 
 * Fixes float precision problem while computing rectangles for transitions.
 
-### [v1.0.0][5]
+### [v1.0][5]
 
 * First version.
 
@@ -28,4 +28,4 @@
 [2]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0.3
 [3]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0.2
 [4]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0.1
-[5]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0.0
+[5]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0
