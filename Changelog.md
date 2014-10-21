@@ -1,10 +1,14 @@
-### [v1.0.4][1]
+### [v1.0.5][6]
+
+* Fixes a precision bug by adding a tolerance when comparing two rectangles with roughly the same aspect ratios.
+
+### [v1.0.4][5]
 
 * Fixes crash when a TransitionGenerator is set;
 * Fixes crash when the view is resized at runtime;
 * Minor changes to the sample app.
 
-### [v1.0.3][2]
+### [v1.0.3][4]
 
 * Fixes crash when an image is set after view is measured;
 * New icon for the sample app;
@@ -16,16 +20,18 @@
 * Starts a new transition when the drawable or the TransitionGenerator is changed;
 * Fixes crash when no drawable is set.
 
-### [v1.0.1][4]
+### [v1.0.1][2]
 
 * Fixes float precision problem while computing rectangles for transitions.
 
-### [v1.0][5]
+### [v1.0][1]
 
 * First version.
 
-[1]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0.4
-[2]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0.3
+
+[1]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0
+[2]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0.1
 [3]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0.2
-[4]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0.1
-[5]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0
+[4]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0.3
+[5]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0.4
+[6]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0.5
