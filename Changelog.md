@@ -1,3 +1,7 @@
+### [v.1.0.6][7]
+
+* No more crashes due to aspect ratio incompatibility in transitions.
+
 ### [v1.0.5][6]
 
 * Fixes a precision bug by adding a tolerance when comparing two rectangles with roughly the same aspect ratios.
@@ -35,3 +39,4 @@
 [4]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0.3
 [5]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0.4
 [6]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0.5
+[7]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0.6
