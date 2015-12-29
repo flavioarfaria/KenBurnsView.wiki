@@ -1,3 +1,9 @@
+### [v.1.0.7][8]
+
+* Drawable rect is only updated if it has meaningful dimensions.
+* Fixes drawable scaling under certain circumstances.
+* Fixes outdated drawable bounds in `RandomTransitionGenerator`.
+
 ### [v.1.0.6][7]
 
 * No more crashes due to aspect ratio incompatibility in transitions.
@@ -40,3 +46,4 @@
 [5]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0.4
 [6]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0.5
 [7]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0.6
+[8]: https://github.com/flavioarfaria/KenBurnsView/tree/v1.0.7
